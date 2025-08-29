@@ -1,0 +1,9 @@
+{
+  "name": "colpa-mia-loyalty-clean",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step'"
+  }
+}
